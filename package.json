@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "A powerful YouTube downloader with Node.js, yt-dlp, and ffmpeg integration",
   "main": "src/index.js",
+  "go": "node download-final.js",
   "scripts": {
     "start": "node src/index.js",
     "go": "node download-final.js",
